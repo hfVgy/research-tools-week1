@@ -1,0 +1,20 @@
+实验一:SHA256 文件哈希计算结果
+
+运行命令:
+python code\file_sha256.py test.txt
+
+输入文件:
+test.txt
+
+文件大小:
+26 bytes
+
+脚本输出:
+文件 test.txt 的SHA256：30fb73663f792d035b6c4707cc84032eb63fcbeb5d27361c5d2f6785b8b3f35e
+
+独立校验:
+Get-FileHash test.txt -Algorithm SHA256
+30FB73663F792D035B6C4707CC84032EB63FCBEB5D27361C5D2F6785B8B3F35E
+
+结论:
+Python 脚本和 Windows Get-FileHash 的计算结果一致，哈希计算正确。
